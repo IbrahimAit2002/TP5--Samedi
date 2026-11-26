@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.env
+
+# Vector stores & local DBs
+chroma_db/
+faiss_index/
+*.sqlite3
+*.db
+
+# LangGraph Studio
+.langgraph_api/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store

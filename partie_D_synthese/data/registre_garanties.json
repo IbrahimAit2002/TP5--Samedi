@@ -1,0 +1,18 @@
+{
+  "PX200-0042": {
+    "modele": "Imprimante PX-200",
+    "date_achat": "2025-05-14",
+    "duree_garantie_mois": 24,
+    "date_fin_garantie": "2027-05-14",
+    "statut": "Sous garantie",
+    "couverture": "Pièces et main-d'œuvre (hors consommables)"
+  },
+  "PX200-0010": {
+    "modele": "Imprimante PX-200",
+    "date_achat": "2022-01-10",
+    "duree_garantie_mois": 24,
+    "date_fin_garantie": "2024-01-10",
+    "statut": "Expirée",
+    "couverture": "Aucune (garantie expirée)"
+  }
+}

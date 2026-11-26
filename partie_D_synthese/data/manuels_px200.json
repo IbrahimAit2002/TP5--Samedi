@@ -1,0 +1,32 @@
+{
+  "passages": [
+    {
+      "id": "doc_px200_p12",
+      "modele": "PX-200",
+      "source": "Manuel_PX200_FR.pdf (page 12, section 4.2)",
+      "contenu": "Lorsque le voyant d'état clignote en orange/rouge et qu'un pictogramme de goutte barrée ou de cartouche apparaît sur l'écran LCD, cela indique un niveau d'encre critique ou une cartouche mal enclenchée. Ouvrez le capot supérieur, retirez la cartouche signalée et réinsérez-la jusqu'au clic de verrouillage."
+    },
+    {
+      "id": "doc_px200_p15",
+      "modele": "PX-200",
+      "source": "Manuel_PX200_FR.pdf (page 15, section 4.5)",
+      "contenu": "Bourrage papier (code E-04) : le pictogramme représentant une feuille froissée avec une flèche vers l'arrière signale un blocage dans le bac d'alimentation. Mettez l'imprimante hors tension avant de retirer la feuille."
+    }
+  ],
+  "figures": [
+    {
+      "ref_image": "img_px200_01",
+      "modele": "PX-200",
+      "source": "Manuel_PX200_FR.pdf (Figure 4.2, page 12)",
+      "description_visuelle": "Écran LCD monochrome affichant un voyant d'alerte clignotant accompagné du pictogramme d'une cartouche d'encre avec un point d'exclamation.",
+      "diagnostic_associe": "Défaut de détection ou niveau critique de la cartouche d'encre noire (code alerte INK-01)."
+    },
+    {
+      "ref_image": "img_px200_02",
+      "modele": "PX-200",
+      "source": "Manuel_PX200_FR.pdf (Figure 4.5, page 15)",
+      "description_visuelle": "Icône de feuille pliée avec flèche rouge et mention E-04.",
+      "diagnostic_associe": "Bourrage papier dans le chemin d'impression arrière."
+    }
+  ]
+}
